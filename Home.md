@@ -1,1 +1,1 @@
-Welcome to the XPS15-7590-Hackintosh wiki!
+This wiki will contain additional information and notes from my build and eventually tutorials on it.
