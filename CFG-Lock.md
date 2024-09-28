@@ -15,11 +15,13 @@ Here is the variable for the CFG Lock in a few versions of the BIOS.
 
 * 1.6.0 - `0x6ED`
 * 1.9.1 - `0x6ED`
+* 1.12.0 - `0x6ED`
 
 Here is the variable for the overclocking (and underclocking) lock in a versions of the BIOS.
 
 * 1.6.0 - `0x789`
 * 1.9.1 - `0x789`
+* 1.12.0 - `0x789`
 
 After booting, you run the command `setup_var_3 <variable> 0x00` where `<variable>` is the hexadecimal number corresponding to your BIOS version and the lock you are removing. So, for example, if I am on BIOS 1.9.1, I would run two commands `setup_var_3 0x6ED 0x00` and `setup_var_3 0x789 0x00` to disable my CFG and overclocking locks respectively. 
 
